@@ -35,10 +35,10 @@ in
   };
   thorium-avx2 = mkThorium {
     pname = "thorium";
-    version = "138.0.7204.303";
+    version = "158.0.8127.41";
     variant = "AVX2";
-    url = "https://github.com/Alex313031/thorium/releases/download/M138.0.7204.303/Thorium_Browser_138.0.7204.303_AVX2.AppImage";
-    hash = "sha256-sXzUgqZ9loprBCObHXLRjkW15EzFFMBbqqqxuQ+ZIjA=";
+    url = "https://github.com/gz83/thorium/releases/download/M158.0.8127.41/Thorium_Browser_158.0.8127.41_AVX2.AppImage";
+    hash = "sha256-Nw0+VAVpwKPvZ6Popm8/GgYl93WCwu+yWqUYDGYThhU=";
   };
   thorium-sse3 = mkThorium {
     pname = "thorium";
