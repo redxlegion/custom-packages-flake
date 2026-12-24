@@ -28,30 +28,30 @@ in
 {
   thorium-avx = mkThorium {
     pname = "thorium";
-    version = "138.0.7204.303";
+    version = "159.0.8154.74";
     variant = "AVX";
-    url = "https://github.com/Alex313031/thorium/releases/download/M138.0.7204.303/Thorium_Browser_138.0.7204.303_AVX.AppImage";
-    hash = "sha256-/IcOKVuAId5F3TOA8JiczQ1mUh3g1U4rMzriueQQN6s="; # Replace with the actual hash
+    url = "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/Thorium_Browser_159.0.8154.74_AVX.AppImage";
+    hash = "sha256-2uyPBT8R2oyyw1f3uLuG7Qzopz/aDYO6Szyaihhdddo="; # Replace with the actual hash
   };
   thorium-avx2 = mkThorium {
     pname = "thorium";
-    version = "158.0.8127.41";
+    version = "M159.0.8154.74";
     variant = "AVX2";
-    url = "https://github.com/gz83/thorium/releases/download/M158.0.8127.41/Thorium_Browser_158.0.8127.41_AVX2.AppImage";
-    hash = "sha256-Nw0+VAVpwKPvZ6Popm8/GgYl93WCwu+yWqUYDGYThhU=";
+    url = "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/Thorium_Browser_159.0.8154.74_AVX2.AppImage";
+    hash = "sha256-yDivm1UnrLLbK0gqgUWEEXybErGXssvPagrDszyyIYI=";
   };
   thorium-sse3 = mkThorium {
     pname = "thorium";
-    version = "138.0.7204.303";
+    version = "159.0.8154.74";
     variant = "SSE3";
-    url = "https://github.com/Alex313031/thorium/releases/download/M138.0.7204.303/Thorium_Browser_138.0.7204.303_SSE3.AppImage";
-    hash = "sha256-GeMbA+8D/Mah6qhLpv8Y4ONzpaxg3xJWVizzMOlilLc=";
+    url = "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/Thorium_Browser_159.0.8154.74_SSE3.AppImage";
+    hash = "sha256-YYprTO/YBAZZHNd641tmAnWrSNpQvhMCDDeUzzejF0I=";
   };
   thorium-sse4 = mkThorium {
     pname = "thorium";
-    version = "138.0.7204.303";
+    version = "159.0.8154.74";
     variant = "SSE4";
-    url = "https://github.com/Alex313031/thorium/releases/download/M138.0.7204.303/Thorium_Browser_138.0.7204.303_SSE4.AppImage";
-    hash = "sha256-g8C/RT3O++4GLb09RahLCB+3RuSE/EfICf9iIAkRccA=";
+    url = "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/Thorium_Browser_159.0.8154.74_SSE4.AppImage";
+    hash = "sha256-FY1swE/6iDbTe4AXEvOM4U8hMdVano+DQTdypfD6uOc=";
   };
 }
