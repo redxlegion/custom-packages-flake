@@ -9,8 +9,8 @@ set -e
 CURRENT_VERSION=$(grep -oP 'version\s*=\s*"\K[^"]+' packages/thorium/default.nix | head -n 1 || echo "0.0.0")
 echo "Current version: $CURRENT_VERSION"
 
-echo "Fetching latest release from Alex313031/thorium..."
-LATEST_TAG=$(gh api repos/Alex313031/thorium/releases/latest --jq .tag_name)
+echo "Fetching latest release from gz83/thorium..."
+LATEST_TAG=$(gh api repos/gz83/thorium/releases/latest --jq .tag_name)
 
 if [ -z "$LATEST_TAG" ] || [ "$LATEST_TAG" == "null" ]; then
     echo "Failed to fetch latest release tag."
@@ -28,7 +28,7 @@ fi
 
 # Check for assets
 echo "Checking for assets..."
-ASSETS=$(gh api repos/Alex313031/thorium/releases/latest --jq '.assets[].name')
+ASSETS=$(gh api repos/gz83/thorium/releases/latest --jq '.assets[].name')
 VARIANTS=("AVX" "AVX2" "SSE3" "SSE4")
 MISSING=false
 
@@ -56,7 +56,7 @@ sed -i "s/$CURRENT_VERSION/$LATEST_VERSION/g" packages/thorium/default.nix
 # Update hashes
 for VARIANT in "${VARIANTS[@]}"; do
     echo "Processing $VARIANT..."
-    DOWNLOAD_URL="https://github.com/Alex313031/thorium/releases/download/${LATEST_TAG}/Thorium_Browser_${LATEST_VERSION}_${VARIANT}.AppImage"
+    DOWNLOAD_URL="https://github.com/gz83/thorium/releases/download/${LATEST_TAG}/Thorium_Browser_${LATEST_VERSION}_${VARIANT}.AppImage"
     
     TEMP_FILE=$(mktemp)
     curl -sL "$DOWNLOAD_URL" -o "$TEMP_FILE"
