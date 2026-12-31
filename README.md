@@ -1,6 +1,6 @@
 # Custom Packages Flake
 
-A Nix flake containing custom packages for NixOS and Linux.
+A Nix flake containing custom packages for NixOS and Linux. This is a fork of another repo that points to the wrong repo for Thorium. Keep in mind two things: 138 may be stable but it's wildly outdated, and the versions in this repo are considered "Beta".
 
 ## Packages
 
